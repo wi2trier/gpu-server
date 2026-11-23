@@ -32,7 +32,7 @@ in
       enable = true;
       listen = {
         default.port = 18000;
-        # Admins read the metrics with `sudo llmhopctl top`.
+        # Admins read the metrics with `sudo llmhop top`.
         admin.metrics = true;
       };
     };
