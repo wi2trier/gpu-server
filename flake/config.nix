@@ -21,6 +21,8 @@ in
     };
     systemConfigs.default = inputs.system-manager.lib.makeSystemConfig {
       inherit specialArgs;
+      # nixos-unstable is ahead of system-manager's supported release list.
+      allowUnsupportedNixpkgs = true;
       # system-manager keeps a top-level overlays argument for recursive cases.
       # nixpkgs.config works as a module option, but nixpkgs.overlays can recurse with overlay functions.
       overlays = [ self.overlays.default ];
