@@ -11,6 +11,7 @@
       git
       git-lfs
       python3Packages.gpustat
+      nvtop
       uv
       findgpu
       userctl
